@@ -1,0 +1,135 @@
+{
+  "dataset": {
+    "n_ratings": 100836,
+    "n_users": 610,
+    "n_movies": 9724,
+    "n_train": 80668,
+    "n_test": 20168
+  },
+  "collaborative_filtering": {
+    "method": "Truncated SVD matrix factorization",
+    "n_factors": 50,
+    "training_time_seconds": 0.3802061080932617,
+    "explained_variance_ratio": 0.4827858503631796,
+    "test_rmse": 0.9319765433285663,
+    "test_mae": 0.7193354127228803,
+    "n_test_ratings_evaluated": 20168
+  },
+  "baselines": {
+    "global_mean_rmse": 1.0488405992661316,
+    "global_mean_mae": 0.8315907281547353,
+    "user_mean_rmse": 0.9497467465720074,
+    "user_mean_mae": 0.7386140470646892
+  },
+  "content_based": {
+    "method": "TF-IDF on genres + cosine similarity",
+    "example_query": "Toy Story (1995)",
+    "example_recommendations": [
+      {
+        "title": "Antz (1998)",
+        "genres": "Adventure|Animation|Children|Comedy|Fantasy",
+        "similarity": 1.0
+      },
+      {
+        "title": "Toy Story 2 (1999)",
+        "genres": "Adventure|Animation|Children|Comedy|Fantasy",
+        "similarity": 1.0
+      },
+      {
+        "title": "Adventures of Rocky and Bullwinkle, The (2000)",
+        "genres": "Adventure|Animation|Children|Comedy|Fantasy",
+        "similarity": 1.0
+      },
+      {
+        "title": "Emperor's New Groove, The (2000)",
+        "genres": "Adventure|Animation|Children|Comedy|Fantasy",
+        "similarity": 1.0
+      },
+      {
+        "title": "Monsters, Inc. (2001)",
+        "genres": "Adventure|Animation|Children|Comedy|Fantasy",
+        "similarity": 1.0
+      },
+      {
+        "title": "Wild, The (2006)",
+        "genres": "Adventure|Animation|Children|Comedy|Fantasy",
+        "similarity": 1.0
+      },
+      {
+        "title": "Shrek the Third (2007)",
+        "genres": "Adventure|Animation|Children|Comedy|Fantasy",
+        "similarity": 1.0
+      },
+      {
+        "title": "Tale of Despereaux, The (2008)",
+        "genres": "Adventure|Animation|Children|Comedy|Fantasy",
+        "similarity": 1.0
+      },
+      {
+        "title": "Asterix and the Vikings (Ast\u00e9rix et les Vikings) (2006)",
+        "genres": "Adventure|Animation|Children|Comedy|Fantasy",
+        "similarity": 1.0
+      },
+      {
+        "title": "Turbo (2013)",
+        "genres": "Adventure|Animation|Children|Comedy|Fantasy",
+        "similarity": 1.0
+      }
+    ]
+  },
+  "example_user_recommendations": {
+    "user_id": 1,
+    "recommendations": [
+      {
+        "title": "Ace Ventura: Pet Detective (1994)",
+        "genres": "Comedy",
+        "predicted_rating": 4.661712854986977
+      },
+      {
+        "title": "Godfather, The (1972)",
+        "genres": "Crime|Drama",
+        "predicted_rating": 4.558798264378296
+      },
+      {
+        "title": "Exorcist, The (1973)",
+        "genres": "Horror|Mystery",
+        "predicted_rating": 4.526561415478916
+      },
+      {
+        "title": "Christmas Story, A (1983)",
+        "genres": "Children|Comedy",
+        "predicted_rating": 4.52092458686203
+      },
+      {
+        "title": "Donnie Darko (2001)",
+        "genres": "Drama|Mystery|Sci-Fi|Thriller",
+        "predicted_rating": 4.5060252140619
+      },
+      {
+        "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1964)",
+        "genres": "Comedy|War",
+        "predicted_rating": 4.505078481114444
+      },
+      {
+        "title": "Airplane! (1980)",
+        "genres": "Comedy",
+        "predicted_rating": 4.4963926372458
+      },
+      {
+        "title": "Chinatown (1974)",
+        "genres": "Crime|Film-Noir|Mystery|Thriller",
+        "predicted_rating": 4.496390071037916
+      },
+      {
+        "title": "Great Escape, The (1963)",
+        "genres": "Action|Adventure|Drama|War",
+        "predicted_rating": 4.490025069040338
+      },
+      {
+        "title": "Jaws (1975)",
+        "genres": "Action|Horror",
+        "predicted_rating": 4.487740262593129
+      }
+    ]
+  }
+}
